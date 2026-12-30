@@ -1,0 +1,19 @@
+name: 功能建议 / Suggestion
+description: 分享具体使用场景 / Share a use case
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: 反馈公开可见，请隐去个人信息。Reports are public. Remove private information.
+  - type: textarea
+    id: context
+    attributes:
+      label: 你遇到了什么困难？ / What problem do you encounter?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 希望如何改善？ / What would help?
+    validations:
+      required: true

@@ -1,0 +1,57 @@
+name: 设备兼容性与故障 / Bug report
+description: 启动、识别、显示、联动或性能问题 / Report a problem on your device
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        仅支持 Windows 11 x64 桌面客户端，暂不支持网页端和 macOS。请勿上传对话、账号、私人路径或原始日志。
+        Desktop apps only. Reports are public. Remove personal information.
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题类型 / Category
+      options:
+        - 启动或退出 / Startup or exit
+        - 客户端状态识别 / Client state
+        - 多屏、缩放或全屏 / Displays and scaling
+        - 动画或性能 / Animation or performance
+        - 联动与设置 / Linking and settings
+        - 其他 / Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 桌宠和系统版本 / DragonPet and Windows versions
+      placeholder: DragonPet 1.0 RC1 rev.2, Windows 11 x64
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: 客户端、版本及语言 / Client, version and language
+      placeholder: ChatGPT 或 Codex，中文或 English
+  - type: input
+    id: screens
+    attributes:
+      label: 显示器与缩放 / Displays and DPI scaling
+      placeholder: 主屏 2560×1600 150%，左侧副屏 1920×1080 100%
+  - type: input
+    id: settings
+    attributes:
+      label: 面板状态与设置 / Status and settings
+      placeholder: 等待窗口同步，30 FPS，缩放 150%，惯性开启，联动关闭
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤与频率 / Steps and frequency
+      placeholder: 请说明操作顺序、窗口是否最小化、问题是否每次出现。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 实际与预期表现 / Actual and expected behavior
+    validations:
+      required: true
